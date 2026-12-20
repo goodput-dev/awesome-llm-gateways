@@ -18,6 +18,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Gateways and proxies
 
 - [Agent Router](https://github.com/theagentrouter/agent-router) - Gateway built on Envoy Gateway that gives applications unified, policy-controlled access to generative AI services.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway written in Go and React that exposes OpenAI- and Anthropic-compatible APIs, with upstream key-pool failover, rate limits, and prepaid usage billing.
 - [Apache APISIX](https://github.com/apache/apisix) - Cloud-native API gateway whose AI plugins proxy, rate-limit and load-balance requests to LLM providers.
 - [Bifrost](https://github.com/maximhq/bifrost) - Gateway written in Go that exposes many LLM providers behind one OpenAI-compatible API, with fallbacks, load balancing and budgets.
 - [fast-litellm](https://github.com/neul-labs/fast-litellm) - Rust extension for LiteLLM that speeds up connection pooling, rate limiting and token counting (maintained by the list authors' affiliates).
