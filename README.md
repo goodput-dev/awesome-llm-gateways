@@ -21,6 +21,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Apache APISIX](https://github.com/apache/apisix) - Cloud-native API gateway whose AI plugins proxy, rate-limit and load-balance requests to LLM providers.
 - [Bifrost](https://github.com/maximhq/bifrost) - Gateway written in Go that exposes many LLM providers behind one OpenAI-compatible API, with fallbacks, load balancing and budgets.
 - [fast-litellm](https://github.com/neul-labs/fast-litellm) - Rust extension for LiteLLM that speeds up connection pooling, rate limiting and token counting (maintained by the list authors' affiliates).
+- [Helicone AI Gateway](https://github.com/Helicone/ai-gateway) - Rust gateway that routes requests to many LLM providers with load balancing, caching and rate limits, in one container.
 - [Higress](https://github.com/higress-group/higress) - Cloud-native API gateway built on Envoy and Istio, with plugins for proxying and governing LLM and MCP traffic.
 - [kgateway](https://github.com/kgateway-dev/kgateway) - Kubernetes-native gateway built on Envoy, with AI gateway features for routing and securing LLM traffic.
 - [Kong](https://github.com/Kong/kong) - API gateway whose AI plugins proxy requests to several LLM providers and add prompt guards, rate limits and analytics.
