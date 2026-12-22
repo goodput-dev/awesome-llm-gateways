@@ -29,6 +29,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [New API](https://github.com/QuantumNous/new-api) - Self-hosted gateway that aggregates LLM providers behind OpenAI-, Claude- and Gemini-compatible APIs, with key and quota management.
 - [Plano](https://github.com/katanemo/plano) - Proxy and data plane for agents, built on Envoy, that handles routing, guardrails and observability of LLM traffic (formerly archgw).
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Lightweight gateway that routes requests to many LLMs through one API, with retries, fallbacks, load balancing and guardrails.
+- [SolanaLM](https://github.com/cryptuon/solanalm) - Experimental OpenAI-compatible gateway that routes inference requests to independent model nodes, with per-request payments on Solana that are simulated by default (maintained by the list authors' affiliates).
 - [ultrallm](https://github.com/goodput-dev/ultrallm) - OpenAI-compatible LLM gateway in a single Rust binary that loads LiteLLM proxy configs, with virtual keys, rate limits and budgets (maintained by the list authors).
 
 ## Model routers
