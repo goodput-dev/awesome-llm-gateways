@@ -26,6 +26,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [kgateway](https://github.com/kgateway-dev/kgateway) - Kubernetes-native gateway built on Envoy, with AI gateway features for routing and securing LLM traffic.
 - [Kong](https://github.com/Kong/kong) - API gateway whose AI plugins proxy requests to several LLM providers and add prompt guards, rate limits and analytics.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Python SDK and proxy server that calls over a hundred LLM APIs in the OpenAI format, with keys, budgets, fallbacks and logging.
+- [MartLLM](https://github.com/al-global-tech/martllm) - Hosted OpenAI- and Anthropic-compatible endpoint that compares sellers per model, swaps one that fails before answering and returns a quoted cost before the call.
 - [New API](https://github.com/QuantumNous/new-api) - Self-hosted gateway that aggregates LLM providers behind OpenAI-, Claude- and Gemini-compatible APIs, with key and quota management.
 - [Plano](https://github.com/katanemo/plano) - Proxy and data plane for agents, built on Envoy, that handles routing, guardrails and observability of LLM traffic (formerly archgw).
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Lightweight gateway that routes requests to many LLMs through one API, with retries, fallbacks, load balancing and guardrails.
