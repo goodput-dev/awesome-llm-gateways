@@ -24,6 +24,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [fast-litellm](https://github.com/neul-labs/fast-litellm) - Rust extension for LiteLLM that speeds up connection pooling, rate limiting and token counting (maintained by the list authors' affiliates).
 - [Helicone AI Gateway](https://github.com/Helicone/ai-gateway) - Rust gateway that routes requests to many LLM providers with load balancing, caching and rate limits, in one container.
 - [Higress](https://github.com/higress-group/higress) - Cloud-native API gateway built on Envoy and Istio, with plugins for proxying and governing LLM and MCP traffic.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted MIT Rust AI gateway where apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key.
 - [kgateway](https://github.com/kgateway-dev/kgateway) - Kubernetes-native gateway built on Envoy, with AI gateway features for routing and securing LLM traffic.
 - [Kong](https://github.com/Kong/kong) - API gateway whose AI plugins proxy requests to several LLM providers and add prompt guards, rate limits and analytics.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Python SDK and proxy server that calls over a hundred LLM APIs in the OpenAI format, with keys, budgets, fallbacks and logging.
